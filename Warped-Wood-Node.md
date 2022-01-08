@@ -10,7 +10,7 @@ The resources that can be given when harvested.
 
 | Item/Block | Chance |
 | --- | --- |
-| Warped Log | 100% | 
+| Warped Stem | 100% | 
 
 # Spawning Conditions
 The fallowing are the settings for the resource to generate.
