@@ -1,4 +1,4 @@
-# Crimson Wood Node
+# Spawning Conditions
 ### Dimensions
 * Nether
 
