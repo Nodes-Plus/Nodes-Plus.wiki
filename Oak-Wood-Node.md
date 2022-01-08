@@ -1,8 +1,8 @@
 # Spawning Conditions
-## Dimensions
+### Dimensions
 * Surface
 
-## Biomes
+### Biomes
 2.1.0 and lower
 * Forest
 * Forest Hills
@@ -19,21 +19,21 @@
 * Swamp
 * Swamp Hills
 
-## Blocks
+### Blocks
 * Grass block
 
-## Structure Group
+### Structure Group
 * Minimum: 5
 * Maximum: 10
 
-## Spawn Probability
+### Spawn Probability
 * 250,000 (per 1,000,000 chunks)
 
-## Spawn Location
+### Spawn Location
 * Ground
 
-## Structure Count
+### Structure Count
 * x1
 
-## Additional Spawn Conditions
+### Additional Spawn Conditions
 * None
