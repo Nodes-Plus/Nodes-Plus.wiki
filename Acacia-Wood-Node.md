@@ -17,10 +17,10 @@ The fallowing are the settings for the resource to generate.
 
 | Setting | Value | Versions |
 | --- | --- | --- |
-| Dimensions | Surface | 2.1.0 and above |
-| Biomes | Savanna, Savanna Plateau, Shattered Savanna, Shattered Savanna Plateau | 2.1.0 and above |
-| Blocks | Grass block | 2.1.0 and above |
-| Structure Group | Minimum: 5, Maximum: 10 | 2.1.0 and above |
-| Spawn Probability | 250,000 (per 1,000,000 chunks) | 2.1.0 and above |
-| Spawn Location | Ground | 2.1.0 and above |
-| Structure Count | 1 | 2.1.0 and above |
+| Dimensions | Surface | 2.0.0 and above |
+| Biomes | Savanna, Savanna Plateau, Shattered Savanna, Shattered Savanna Plateau | 2.0.0 and above |
+| Blocks | Grass block | 2.0.0 and above |
+| Structure Group | Minimum: 5, Maximum: 10 | 2.0.0 and above |
+| Spawn Probability | 250,000 (per 1,000,000 chunks) | 2.0.0 and above |
+| Spawn Location | Ground | 2.0.0 and above |
+| Structure Count | 1 | 2.0.0 and above |
