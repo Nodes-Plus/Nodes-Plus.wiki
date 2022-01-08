@@ -2,7 +2,7 @@
 The total time for the block to regenerate with one additional resource.
 | Ticks | Time |
 | --- | --- |
-| 24000 | 20 minutes |
+| 48000 | 40 minutes |
 
 # Resources
 The resources that can be given when harvested.
