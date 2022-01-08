@@ -1,4 +1,4 @@
-#Spawning Conditions
+# Spawning Conditions
 ## Dimensions
 * Surface
 
