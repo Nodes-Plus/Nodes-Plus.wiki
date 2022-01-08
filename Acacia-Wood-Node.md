@@ -1,34 +1,26 @@
 # Regeneration
 The total time for the block to regenerate with one additional resource.
-* 2400 ticks (2 minutes)
+
+| Ticks | Time |
+| --- | --- |
+| 2400 | 2 minutes |
+
+# Resources
+The resources that can be given when harvested.
+
+| Item/Block | Chance |
+| --- | --- |
+| Acacia Log | 100% | 
 
 # Spawning Conditions
 The fallowing are the settings for the resource to generate.
-### Dimensions
-* Surface
 
-### Biomes
-2.1.0 and above
-* Savanna
-* Savanna Plateau
-* Shattered Savanna
-* Shattered Savanna Plateau
-
-### Blocks
-* Grass block
-
-### Structure Group
-* Minimum: 5
-* Maximum: 10
-
-### Spawn Probability
-* 250,000 (per 1,000,000 chunks)
-
-### Spawn Location
-* Ground
-
-### Structure Count
-* x1
-
-### Additional Spawn Conditions
-* None
+| Setting | Value | Versions |
+| --- | --- | --- |
+| Dimensions | Surface | 2.1.0 and above |
+| Biomes | Savanna, Savanna Plateau, Shattered Savanna, Shattered Savanna Plateau | 2.1.0 and above |
+| Blocks | Grass block | 2.1.0 and above |
+| Structure Group | Minimum: 5, Maximum: 10 | 2.1.0 and above |
+| Spawn Probability | 250,000 (per 1,000,000 chunks) | 2.1.0 and above |
+| Spawn Location | Ground | 2.1.0 and above |
+| Structure Count | 1 | 2.1.0 and above |
