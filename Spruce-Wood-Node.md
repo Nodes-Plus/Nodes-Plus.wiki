@@ -1,4 +1,9 @@
+# Regeneration
+The total time for the block to regenerate with one additional resource.
+* 2400 ticks (2 minutes)
+
 # Spawning Conditions
+The fallowing are the settings for the resource to generate.
 ### Dimensions
 * Surface
 
